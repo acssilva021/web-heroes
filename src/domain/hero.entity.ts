@@ -10,7 +10,7 @@ export class HeroEntity {
     this.validar();
   }
 
-  // Método de validação da instância (PTD item e)
+  // Método de validação da instância
   validar(): void {
     if (!this.nome || !this.poder) {
       throw new Error('O herói precisa ter nome e poder informados.');
@@ -29,11 +29,9 @@ export class HeroEntity {
   alternarStatus(): void {
     this.ativo = !this.ativo;
   }
-
-  /**
-   * Método estático auxiliar (PTD item e):
-   * Valida rapidamente se um objeto qualquer possui a estrutura mínima de um herói.
-   */
+  
+   //Método estático auxiliar:
+   //Valida rapidamente se um objeto qualquer possui a estrutura mínima de um herói.
   static isValid(data: any): boolean {
     return Boolean(data && data.nome && data.poder);
   }

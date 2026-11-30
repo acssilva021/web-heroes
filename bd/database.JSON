@@ -2,7 +2,7 @@
   {
     "id": 1,
     "nome": "Homem de Ferro",
-    "poder": "Armadura de alta tecnologia e intelecto genial",
+    "poder": "Armadura de alta tecnologia e intelecto genial.",
     "universo": "Marvel",
     "ativo": true
   },
